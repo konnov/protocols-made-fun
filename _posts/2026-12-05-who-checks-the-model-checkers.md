@@ -237,7 +237,7 @@ checker. I am curious about finding bugs there as well!
 [TLX]: https://github.com/tlaplus-x/tlx
 [tla-foundation]: https://foundation.tlapl.us/
 [vts]: https://github.com/tlaplus/ValidationTestSuite 
-[FuzzTLA]: https://github.com/tlaplus/FuzzTLA
+[FuzzTLA]: https://github.com/tlaplus/model-checker-hardening
 [report]: https://arxiv.org/abs/2612.06013
 [Hypothesis]: https://hypothesis.works/
 [issues]: https://github.com/tlaplus/model-checker-hardening/issues?q=is%3Aissue
