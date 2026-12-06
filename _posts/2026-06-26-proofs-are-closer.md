@@ -89,6 +89,8 @@ and more theorems.
   <figcaption>Figure 1: Relation between specifications, invariants, and proofs.</figcaption>
 </figure>
 
+<!-- post-cta-here -->
+
 ## 1. Proving inductiveness and safety with Lean 4
 
 To write the Lean proofs, we start with the specification of Ben-Or protocol in

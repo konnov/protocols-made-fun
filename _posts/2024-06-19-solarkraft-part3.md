@@ -32,6 +32,8 @@ overview of the various features of Solarkraft, and explain how to use each
 one, step-by-step.  We’ve recorded a short video demonstrating every command,
 which you can follow along as we give more details:
 
+<!-- post-cta-here -->
+
 ### A two-minute demo
 
 {% include youtube.html id="bRrjsHjMEOk" %}

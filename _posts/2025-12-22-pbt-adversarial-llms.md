@@ -24,6 +24,8 @@ testing][scott-pbt] by [Scott Wlaschin][]. If you are looking for a light
 example that stresses the importance of writing good properties and having them
 checked, this post is for you.
 
+<!-- post-cta-here -->
+
 ## 1. Adversarial Developer
 
 A few days ago, I watched the [talk on property-based testing][scott-pbt] by

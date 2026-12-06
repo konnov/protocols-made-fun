@@ -33,6 +33,8 @@ my eye. Finally, Markdown is not nearly as good as LaTeX. I could not
 reproduce the last section of [TLA+ Summary][], which maps ASCII operators to
 their LaTeX presentation.
 
+<!-- post-cta-here -->
+
 ## Module-Level Constructs
 
 ```tlaplus

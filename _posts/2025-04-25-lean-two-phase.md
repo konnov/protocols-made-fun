@@ -125,6 +125,8 @@ Table of Contents
 1. [Property\-based testing in Lean](#4-property-based-testing-in-lean)
 1. [Propositional specification in Lean](#5-propositional-specification-in-lean)
 
+<!-- post-cta-here -->
+
 ## 1. A brief intro to Two-phase commit and the TLA<sup>+</sup> specification
 
 I am giving only a very brief introduction in two-phase commit. It is quite a

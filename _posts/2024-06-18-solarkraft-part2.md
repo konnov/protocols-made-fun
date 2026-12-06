@@ -27,6 +27,8 @@ _This is the second in a series of blog posts introducing [Solarkraft][], a TLA+
 
 _Solarkraft has been developed in collaboration by [Igor Konnov][], [Jure Kukovec][], [Andrey Kuprianov][] and [Thomas Pani][]._
 
+<!-- post-cta-here -->
+
 ## Running Example: The Soroban Timelock Contract
 
 In this post, we'll explore how to write small and modular runtime monitors in Solarkraft for Soroban contracts. [Soroban][] is the Rust-based smart contract language of the [Stellar blockchain][Stellar]. In fact, we will take a 127 LOC Soroban smart contract and specify (part of) its behavior in just 11 lines of Solarkraft and TLA+. 🚀

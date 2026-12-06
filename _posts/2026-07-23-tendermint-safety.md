@@ -68,6 +68,8 @@ business priority anymore.
 In the following sections, I give a bit more details about the process of fixing
 the inductive invariant and generating the proofs.
 
+<!-- post-cta-here -->
+
 ## 1. Repairing the inductive invariant
 
 In any case, to write the proofs, I had to fix the inductive invariant first.  A

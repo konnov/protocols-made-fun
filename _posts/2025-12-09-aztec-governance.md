@@ -13,6 +13,8 @@ typescript: true
 
 **Date:** December 9, 2025
 
+<!-- post-cta-here -->
+
 ## 1. Introduction
 
 In August 2025, [Aztec Labs][] engaged [Thomas Pani][] and [Igor Konnov][] to formally specify and verify the new **Aztec Governance Protocol** – the core on-chain system that governs [Aztec Network][].

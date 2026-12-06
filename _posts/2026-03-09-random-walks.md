@@ -63,6 +63,8 @@ researchers, upon request."
 
 <a id="quick-summary"></a>
 
+<!-- post-cta-here -->
+
 ## 1. Quick summary for the impatient readers
 
 Look at two groups of figures below. They summarize the results of running

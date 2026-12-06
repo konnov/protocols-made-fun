@@ -30,32 +30,7 @@ layout: base
     {% if cta == false %}
       {{ rendered_content }}
     {% else %}
-      {% assign post_sections = rendered_content | split: '<h2' %}
-      {% if post_sections.size > 2 %}
-        {% for section in post_sections %}
-          {% if forloop.first %}
-            {{ section }}
-            <div class="post-cta">
-              <p class="post-cta__title">Need this kind of work for your protocol?</p>
-              <p>I help teams turn distributed-system behavior into executable specs,
-                 model-checking campaigns, and CI-ready conformance harnesses.
-                 I can also help your team to pick up TLA<sup>+</sup> and related tools
-                 as well as to explain where your verification efforts may run into a bottleneck.
-                 </p>
-              <a class="post-cta__link" href="/contact.html">Discuss your system</a>
-            </div>
-          {% else %}
-            <h2{{ section }}
-          {% endif %}
-        {% endfor %}
-      {% else %}
-        {{ content }}
-        <div class="post-cta">
-          <p class="post-cta__title">Need this kind of work for your protocol?</p>
-          <p>I help teams turn distributed-system behavior into executable specs, model-checking campaigns, and CI-ready conformance harnesses.</p>
-          <a class="post-cta__link" href="/contact.html">Discuss your system</a>
-        </div>
-      {% endif %}
+      {{ rendered_content | embed_post_cta }}
     {% endif %}
   </div>
 

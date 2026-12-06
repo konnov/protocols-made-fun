@@ -126,6 +126,8 @@ request."
 **Want to skip the long text?** [Jump to the
 conclusions](#conclusions).
 
+<!-- post-cta-here -->
+
 ## 1. The effort
 
 This experiment took about two months, from March 2026 to April 2026. The git

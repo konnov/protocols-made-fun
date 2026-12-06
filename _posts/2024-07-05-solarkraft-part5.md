@@ -29,6 +29,8 @@ _This is the fifth and last in a series of blog posts introducing [Solarkraft][]
 In this post we first formally define what hybrid blockchain runtime monitors are (from the formal methods point of view), as then proceed to explore the far-reaching avenues of how to go from _offline monitoring_, as done now in Solarkraft, to truly _online monitoring_ on the live blockchain.
 
 
+<!-- post-cta-here -->
+
 ## Verifying Runtime Monitors on a Blockchain 📒
 
 After reading the [previous post on hybrid blockchain monitors][part4] you may say: "All that is nice and good, but here are a few questions that still need to be addressed..." For people with different backgrounds these are probably the main ones:
