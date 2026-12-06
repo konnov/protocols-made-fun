@@ -28,6 +28,8 @@ _Solarkraft has been developed in collaboration by [Igor Konnov][], [Jure Kukove
 
 Since the advent of smart contract-enabled blockchains like [Ethereum][] and [Stellar][], smart contracts have become the power engines underlying decentralized applications (dApps) on blockchains. These self-executing contracts are computer programs that automate digital agreements and transactions, enabling trustless interactions without the need for intermediaries. Smart contracts hold immense potential for transforming various industries, from finance to supply chain management. However, a hidden vulnerability lurks within these powerful tools: software bugs. 🐛
 
+<!-- post-cta-here -->
+
 ## The High Cost of Tiny Errors
 
 Unlike traditional software, smart contracts are **immutable** after deployment. So even if a vulnerability is found, it is impossible to patch a smart contract on the fly. In addition, a smart contract transaction **cannot simply be undone**. Once it has taken place, it is permanently recorded on the blockchain. Nowadays, it is very unlikely that blockchain validators would agree to halt the entire blockchain to allow the contract authors to remedy the issue (as they did years ago for the _DAO Hack_ – see below).

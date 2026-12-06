@@ -18,6 +18,8 @@ to a slightly different domain: governance contracts in Solidity. This blogpost
 summarizes our experience and highlights the important modeling decisions we
 made.
 
+<!-- post-cta-here -->
+
 ## 1. Introduction
 
 [ZKsync Governance][zksync-gov] is a protocol that allows governance bodies

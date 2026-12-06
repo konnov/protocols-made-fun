@@ -36,6 +36,8 @@ problem of finding a small scope. Then, it is your turn to decide how this blog
 post should continue. If someone gives me an interesting example or insight in a
 [comment][leave-comment], I will update this blog post accordingly.
 
+<!-- post-cta-here -->
+
 ## 1. Example 1: Buggy circular buffer
 
 ### 1.1. The specification

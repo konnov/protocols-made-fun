@@ -543,6 +543,31 @@ function feedUtmHtml(input, baseUrl = siteUrl) {
   });
 }
 
+function postCtaHtml() {
+  return `<div class="post-cta">
+  <p class="post-cta__title">Need this kind of work for your protocol?</p>
+  <p>I help teams turn distributed-system behavior into executable specs,
+     model-checking campaigns, and CI-ready conformance harnesses.
+     I can also help your team to pick up TLA<sup>+</sup> and related tools
+     as well as to explain where your verification efforts may run into a bottleneck.</p>
+  <a class="post-cta__link" href="/contact.html">Discuss your system</a>
+</div>`;
+}
+
+function embedPostCta(input) {
+  const content = String(input ?? "");
+  const marker = "<!-- post-cta-here -->";
+  if (content.includes(marker)) {
+    return content.replace(marker, postCtaHtml());
+  }
+
+  const firstHeading = content.search(/<h2(?:\s|>)/i);
+  if (firstHeading >= 0) {
+    return `${content.slice(0, firstHeading)}${postCtaHtml()}${content.slice(firstHeading)}`;
+  }
+  return `${content}${postCtaHtml()}`;
+}
+
 function listValues(value) {
   if (!value) {
     return [];
@@ -686,6 +711,7 @@ module.exports = function (eleventyConfig) {
   eleventyConfig.addLiquidFilter("feed_utm_url", feedUtmUrl);
   eleventyConfig.addLiquidFilter("feed_utm_html", feedUtmHtml);
   eleventyConfig.addLiquidFilter("canonicalize_internal_urls", canonicalizeInternalHtml);
+  eleventyConfig.addLiquidFilter("embed_post_cta", embedPostCta);
   eleventyConfig.addLiquidFilter("date_to_xmlschema", (date) => new Date(date === "now" ? Date.now() : date).toISOString());
   eleventyConfig.addLiquidFilter("date_short", (date) => {
     return new Intl.DateTimeFormat("en", { month: "short", day: "numeric", year: "numeric" }).format(new Date(date));

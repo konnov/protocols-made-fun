@@ -14,6 +14,8 @@ math: true
 **Update:** We have published an arXiv paper about ChonkyBFT. Check the
 details [here](https://arxiv.org/abs/2503.15380).
 
+<!-- post-cta-here -->
+
 ## 1. Introduction
 
 Earlier this year, I was engaged by the Security Team at [MatterLabs][]. They

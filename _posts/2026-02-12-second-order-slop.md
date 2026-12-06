@@ -168,6 +168,9 @@ regret missing in a code review (by Sonnet 4.5 and Opus 4.5):
  Again, a bit non-standard setup threw it off.
  
  
+
+<!-- post-cta-here -->
+
 ## Want to talk?
  
 <!-- References -->

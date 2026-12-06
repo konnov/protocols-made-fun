@@ -65,6 +65,8 @@ to verify safety of a distributed algorithms. To name a few examples, there were
 larger-scale efforts such as [IronFleet][], [Verdi][], [Disel][], and
 [Bythos][].
 
+<!-- post-cta-here -->
+
 ## Table of contents
 
 1. [What to prove?](#1-what-to-prove)

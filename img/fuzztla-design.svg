@@ -1,0 +1,58 @@
+<svg xmlns="http://www.w3.org/2000/svg" width="1200" height="460" viewBox="0 0 1200 460" role="img" aria-labelledby="title desc">
+  <title id="title">FuzzTLA differential testing design</title>
+  <desc id="desc">FuzzTLA generates a TLA Plus specification. SANY checks the source, which is then sent to TLC and to Apalache. Apalache also receives the generated IR JSON. The verdicts are compared, and selected inputs seed the next generation.</desc>
+  <defs>
+    <marker id="arrow" viewBox="0 0 10 10" refX="9" refY="5" markerWidth="7" markerHeight="7" orient="auto-start-reverse">
+      <path d="M 0 0 L 10 5 L 0 10 z" fill="#4f6f94"/>
+    </marker>
+    <marker id="feedback-arrow" viewBox="0 0 10 10" refX="9" refY="5" markerWidth="7" markerHeight="7" orient="auto-start-reverse">
+      <path d="M 0 0 L 10 5 L 0 10 z" fill="#896f9d"/>
+    </marker>
+  </defs>
+
+  <g fill="none" stroke="#4f6f94" stroke-width="2.5" marker-end="url(#arrow)">
+    <path d="M200 205 H250"/>
+    <path d="M400 205 H465"/>
+    <path d="M540 165 V105 Q540 85 560 85 H690"/>
+    <path d="M615 205 H690"/>
+    <path d="M615 225 H640 Q650 225 650 240 V295 Q650 305 665 305 H690"/>
+    <path d="M110 245 V345 Q110 355 125 355 H650 Q665 355 665 340 H690"
+          stroke-dasharray="7 5"/>
+    <path d="M800 205 H925"/>
+    <path d="M800 305 H865 Q880 305 880 290 V235 H925"/>
+    <path d="M910 85 H940 Q955 85 955 100 V170"/>
+    <path d="M1060 205 H1090"/>
+  </g>
+
+  <path d="M1170 235 V400 Q1170 420 1150 420 H110 Q90 420 90 400 V235"
+        fill="none" stroke="#896f9d" stroke-width="2.5"
+        stroke-dasharray="9 7" marker-end="url(#feedback-arrow)"/>
+
+  <text x="375" y="345" fill="#536f8d" font-family="Arial, Helvetica, sans-serif"
+        font-size="16" text-anchor="middle">IR JSON</text>
+  <text x="650" y="447" fill="#896f9d" font-family="Arial, Helvetica, sans-serif"
+        font-size="17" text-anchor="middle">next generation</text>
+
+  <g stroke-width="2.5">
+    <rect x="20" y="165" width="180" height="80" rx="7" fill="#eef5ff" stroke="#6e8fb8"/>
+    <rect x="250" y="165" width="150" height="80" rx="7" fill="#f5f5f5" stroke="#6e8fb8"/>
+    <rect x="465" y="165" width="150" height="80" rx="7" fill="#f5f5f5" stroke="#6e8fb8"/>
+    <rect x="690" y="50" width="220" height="70" rx="7" fill="#f3f3f3" stroke="#8b8b8b"/>
+    <rect x="690" y="170" width="110" height="70" rx="7" fill="#eef5ff" stroke="#6e8fb8"/>
+    <rect x="690" y="270" width="110" height="70" rx="7" fill="#eef5ff" stroke="#6e8fb8"/>
+    <rect x="925" y="170" width="135" height="70" rx="7" fill="#eef5ff" stroke="#6e8fb8"/>
+    <rect x="1090" y="170" width="105" height="70" rx="7" fill="#f7f0fa" stroke="#896f9d"/>
+  </g>
+
+  <g fill="#263648" font-family="Arial, Helvetica, sans-serif" font-size="17" text-anchor="middle">
+    <text x="110" y="211">Generate</text>
+    <text x="325" y="211">TLA+ source</text>
+    <text x="540" y="211">Parse with SANY</text>
+    <text x="800" y="92">Generic checker (optional)</text>
+    <text x="745" y="212">TLC</text>
+    <text x="745" y="312">Apalache</text>
+    <text x="992.5" y="212">Compare verdicts</text>
+    <text x="1142.5" y="201">Select inputs</text>
+    <text x="1142.5" y="224">for mutation</text>
+  </g>
+</svg>

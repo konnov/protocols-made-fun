@@ -34,6 +34,8 @@ Even though I still have some equity there, not knowing its current value, I do
 not feel financially motivated to promote their work or products. I am fixing
 small issues in Quint, when my customers ask me to do that.
 
+<!-- post-cta-here -->
+
 ## 1. Why I am using TLA+
 
 <img src="{{ site.baseurl }}/assets/images/heart-tlaplus.png"

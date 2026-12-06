@@ -136,6 +136,8 @@ pay for 2–4 weeks of contract work, or for 1 week of contract work and then wa
 3 weeks for a model checker. However, if time is critical, it makes sense to
 invest in both approaches.
 
+<!-- post-cta-here -->
+
 ## Table of contents
 
   * [1\. Eventually perfect failure detector in pseudo\-code](#1-eventually-perfect-failure-detector-in-pseudo-code)

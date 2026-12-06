@@ -28,6 +28,8 @@ _This is the fourth in a series of blog posts introducing [Solarkraft][], a TLA+
 While the previous posts explain the current state of the project, in this one we take one step further, and explore the directions in which we plan to evolve blockchain runtime monitoring with Solarkraft. Throughout the post we are using the same [`timelock` contract][timelock] from `soroban-examples` that was used in [Part 2: "Guardians of the Blockchain"][part2]; please explore at least this post first to acquire the necessary context.
 
 
+<!-- post-cta-here -->
+
 ## Blockchain Runtime Monitors
 
 Runtime monitoring, also known as [runtime verification][], is a well-established field, where many practical approaches have been devised and applied successfully. Based on this heritage, we proposed the first version of a Web3 runtime monitoring system for the Stellar blockchain in [Part 2: "Guardians of the Blockchain"][part2]. Our system is based on the [TLA+][] specification language, a well-established formalism for specifying and verifying distributed systems. 
